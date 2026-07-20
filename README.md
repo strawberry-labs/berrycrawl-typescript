@@ -2,7 +2,7 @@
 
 The official TypeScript SDK for turning websites into clean content, structured data, screenshots, search results, site maps, and brand profiles.
 
-[Documentation](https://docs.berrycrawl.com) · [Dashboard](https://app.berrycrawl.com) · [GitHub](https://github.com/strawberry-labs/berrycrawl-typescript)
+[Documentation](https://docs.berrycrawl.com) · [Dashboard](https://berrycrawl.com/app) · [GitHub](https://github.com/strawberry-labs/berrycrawl-typescript)
 
 ## Installation
 
@@ -12,7 +12,7 @@ npm install berrycrawl
 
 ## Quickstart
 
-Create an API key in the [Berrycrawl dashboard](https://app.berrycrawl.com), set it as `BERRYCRAWL_API_KEY`, then:
+Create an API key in the [Berrycrawl dashboard](https://berrycrawl.com/app), set it as `BERRYCRAWL_API_KEY`, then:
 
 ```ts
 import { Berrycrawl } from "berrycrawl";
