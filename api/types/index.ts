@@ -2,6 +2,8 @@ export * from "./AccountResponse.js";
 export * from "./ActionDto.js";
 export * from "./AgentConfigDto.js";
 export * from "./BrandAsset.js";
+export * from "./BrandComponentStyle.js";
+export * from "./BrandDesignSystem.js";
 export * from "./BrandProfile.js";
 export * from "./BrandResponse.js";
 export * from "./CancelJobResponse.js";

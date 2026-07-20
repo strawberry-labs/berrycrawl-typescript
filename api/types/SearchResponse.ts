@@ -5,15 +5,7 @@ import type * as berrycrawl from "../index.js";
 export interface SearchResponse {
     creditsUsed: number;
     data: berrycrawl.SearchResult[];
-    provider: SearchResponse.Provider;
     query: string;
     success: boolean;
     total: number;
-}
-
-export namespace SearchResponse {
-    export const Provider = {
-        Parallel: "parallel",
-    } as const;
-    export type Provider = (typeof Provider)[keyof typeof Provider];
 }

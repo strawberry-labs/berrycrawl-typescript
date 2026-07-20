@@ -3,12 +3,13 @@
 import type * as berrycrawl from "../index.js";
 
 export interface BrandProfile {
+    branding?: berrycrawl.BrandDesignSystem | undefined;
     colors: BrandProfile.Colors.Item[];
     description?: string | undefined;
     domain: string;
     fonts: BrandProfile.Fonts.Item[];
     images: berrycrawl.BrandAsset[];
-    language?: string | undefined;
+    language?: (string | null) | undefined;
     logos: berrycrawl.BrandAsset[];
     name: string;
     socials: BrandProfile.Socials.Item[];
